@@ -1,0 +1,44 @@
+<!-- Форма новой идеи и редактирования идеи -->
+<h1>{{heading}}</h1>
+<form class="panel form-wide" method="post" action="{{action}}" enctype="multipart/form-data" novalidate>
+  <div class="f">
+    <label for="title">Заголовок *</label>
+    <input id="title" name="title" maxlength="100" value="{{title}}">
+    <span class="mut">3–100 символов</span>
+    <div class="err" role="alert">{{err_title}}</div>
+  </div>
+
+  <div class="f">
+    <label for="category">Категория *</label>
+    <select id="category" name="category">{{{categoryOptions}}}</select>
+    <div class="err" role="alert">{{err_category}}</div>
+  </div>
+
+  <div class="f">
+    <label for="problem">Описание проблемы *</label>
+    <textarea id="problem" name="problem" maxlength="1000">{{problem}}</textarea>
+    <span class="mut">10–1000 символов</span>
+    <div class="err" role="alert">{{err_problem}}</div>
+  </div>
+
+  <div class="f">
+    <label for="solution">Предлагаемое решение *</label>
+    <textarea id="solution" name="solution" maxlength="1000">{{solution}}</textarea>
+    <span class="mut">10–1000 символов</span>
+    <div class="err" role="alert">{{err_solution}}</div>
+  </div>
+
+  <div class="f">
+    <label for="image">Фото</label>
+    {{{currentPhoto}}}
+    <input id="image" name="image" type="file" accept="image/png,image/jpeg,image/webp">
+    <span class="mut">Необязательно. PNG, JPEG или WebP, до 3 МБ.</span>
+    <div class="err" role="alert">{{err_image}}</div>
+  </div>
+
+  <div class="err" role="alert">{{err_form}}</div>
+  <div class="row">
+    <button class="btn pr">{{submitLabel}}</button>
+    <a class="btn" href="{{cancelHref}}">Отмена</a>
+  </div>
+</form>

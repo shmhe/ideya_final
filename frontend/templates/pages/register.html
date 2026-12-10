@@ -1,0 +1,32 @@
+<!-- Регистрация -->
+<div class="panel narrow">
+  <h1>Регистрация</h1>
+  <form method="post" action="/register" novalidate>
+    <div class="f">
+      <label for="login">Логин</label>
+      <input id="login" name="login" autocomplete="username" maxlength="30" value="{{login}}">
+      <span class="mut">Латиница, цифры, _ . - ; 3–30 символов</span>
+      <div class="err" role="alert">{{err_login}}</div>
+    </div>
+    <div class="f">
+      <label for="email">Электронная почта</label>
+      <input id="email" name="email" type="email" autocomplete="email" maxlength="254" value="{{email}}">
+      <span class="mut">Нужна действующая почта: домен проверяется</span>
+      <div class="err" role="alert">{{err_email}}</div>
+    </div>
+    <div class="f">
+      <label for="name">Имя</label>
+      <input id="name" name="name" autocomplete="name" maxlength="40" value="{{name}}">
+      <div class="err" role="alert">{{err_name}}</div>
+    </div>
+    <div class="f">
+      <label for="password">Пароль</label>
+      <input id="password" name="password" type="password" autocomplete="new-password" maxlength="72">
+      <span class="mut">Не менее 6 символов</span>
+      <div class="err" role="alert">{{err_password}}</div>
+    </div>
+    <div class="err" role="alert">{{err_form}}</div>
+    <button class="btn pr">Создать аккаунт</button>
+  </form>
+  <p>Уже есть аккаунт? <a href="/login">Войти</a></p>
+</div>

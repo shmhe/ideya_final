@@ -1,0 +1,20 @@
+<!-- Вход -->
+<div class="panel narrow">
+  <h1>Вход</h1>
+  <form method="post" action="/login" novalidate>
+    <div class="f">
+      <label for="login">Логин или почта</label>
+      <input id="login" name="login" autocomplete="username" maxlength="254" value="{{login}}">
+      <div class="err" role="alert">{{err_login}}</div>
+    </div>
+    <div class="f">
+      <label for="password">Пароль</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" maxlength="72">
+      <div class="err" role="alert">{{err_password}}</div>
+    </div>
+    <div class="err" role="alert">{{err_form}}</div>
+    <button class="btn pr">Войти</button>
+  </form>
+  <p>Нет аккаунта? <a href="/register">Зарегистрироваться</a></p>
+  <p class="mut">Демо: anna, boris, clara, mod — пароль Demo123!</p>
+</div>

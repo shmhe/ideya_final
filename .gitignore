@@ -1,0 +1,7 @@
+text
+node_modules/
+.env
+*.db-wal
+*.db-shm
+.DS_Store
+.vscode/

@@ -1,0 +1,10 @@
+<form class="comment-form" method="post" action="/idea/{{ideaId}}/comment" novalidate>
+  <div class="f">
+    <label for="ctext">Ваш комментарий</label>
+    <textarea id="ctext" name="text" maxlength="500">{{text}}</textarea>
+    <span class="mut">До 500 символов</span>
+    <div class="err" role="alert">{{err_text}}</div>
+  </div>
+  <div class="err" role="alert">{{err_form}}</div>
+  <button class="btn pr">Отправить</button>
+</form>

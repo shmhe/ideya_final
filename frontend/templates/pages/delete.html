@@ -1,0 +1,15 @@
+<!-- Подтверждение удаления идеи или комментария (только для модератора) -->
+<h1>Удалить {{what}}?</h1>
+<form class="panel form-wide" method="post" action="{{action}}" novalidate>
+  <p>Запись будет скрыта от пользователей, но сохранится для модератора.</p>
+  <div class="f">
+    <label for="reason">Причина удаления *</label>
+    <textarea id="reason" name="reason" maxlength="500">{{reason}}</textarea>
+    <div class="err" role="alert">{{err_reason}}</div>
+  </div>
+  <div class="err" role="alert">{{err_form}}</div>
+  <div class="row">
+    <button class="btn dg">Удалить</button>
+    <a class="btn" href="{{cancelHref}}">Отмена</a>
+  </div>
+</form>

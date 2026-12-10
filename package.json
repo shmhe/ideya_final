@@ -1,0 +1,16 @@
+{
+  "name": "est-ideya",
+  "version": "1.0.0",
+  "description": "Есть идея: площадка, где студенты предлагают улучшения для колледжа",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file=.env backend/server.js",
+    "seed": "node --env-file=.env backend/seed.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.3"
+  }
+}

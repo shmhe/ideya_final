@@ -1,0 +1,18 @@
+<!-- Подтверждение почты: ввод 6-значного кода -->
+<div class="panel narrow">
+  <h1>Подтверждение почты</h1>
+  <p>Мы отправили 6-значный код на <b>{{email}}</b>. Он действует 10 минут.</p>
+  <form method="post" action="/register/verify" novalidate>
+    <div class="f">
+      <label for="code">Код из письма</label>
+      <input id="code" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]*" maxlength="6" autofocus>
+      <div class="err" role="alert">{{err_code}}</div>
+    </div>
+    <div class="err" role="alert">{{err_form}}</div>
+    <button class="btn pr">Подтвердить</button>
+  </form>
+  <form method="post" action="/register/resend">
+    <button class="btn">Отправить код ещё раз</button>
+  </form>
+  <p>Ошиблись в данных? <a href="/register">Начать заново</a></p>
+</div>

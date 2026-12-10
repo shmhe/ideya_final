@@ -1,0 +1,17 @@
+<!-- Подтверждение блокировки аккаунта (только для модератора) -->
+<h1>Заблокировать аккаунт?</h1>
+<form class="panel form-wide" method="post" action="{{action}}" novalidate>
+  <p><strong>{{name}}</strong> ({{login}}) не сможет войти на сайт, текущие сеансы будут закрыты.
+     Идеи и комментарии останутся. Блокировку можно снять в разделе модератора.</p>
+  <div class="f">
+    <label for="reason">Причина блокировки *</label>
+    <textarea id="reason" name="reason" maxlength="500">{{reason}}</textarea>
+    <div class="mut">Причину увидит сам пользователь при попытке войти.</div>
+    <div class="err" role="alert">{{err_reason}}</div>
+  </div>
+  <div class="err" role="alert">{{err_form}}</div>
+  <div class="row">
+    <button class="btn dg">Заблокировать</button>
+    <a class="btn" href="/mod">Отмена</a>
+  </div>
+</form>

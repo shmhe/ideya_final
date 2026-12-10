@@ -1,0 +1,58 @@
+<!-- Настройки аккаунта: фото профиля, имя, пароль -->
+<h1>Настройки аккаунта</h1>
+
+<section class="panel settings">
+  <h2>Фото профиля</h2>
+  <div class="avatar-row">
+    {{{avatar}}}
+    <div class="avatar-controls">
+      <form method="post" action="/settings/avatar" enctype="multipart/form-data" novalidate>
+        <div class="f">
+          <label for="avatar">Выберите изображение</label>
+          <input id="avatar" name="avatar" type="file" accept="image/png,image/jpeg,image/webp">
+          <span class="mut">PNG, JPEG или WebP, до 1 МБ. На странице фото показывается квадратом по центру.</span>
+          <div class="err" role="alert">{{err_avatar}}</div>
+        </div>
+        <button class="btn pr">Загрузить фото</button>
+      </form>
+      {{{removeAvatar}}}
+    </div>
+  </div>
+</section>
+
+<section class="panel settings">
+  <h2>Имя</h2>
+  <form method="post" action="/settings/name" novalidate>
+    <p class="mut">Логин: {{login}} (изменить нельзя){{{emailLine}}}</p>
+    <div class="f">
+      <label for="name">Имя</label>
+      <input id="name" name="name" autocomplete="name" maxlength="40" value="{{name}}">
+      <span class="mut">От 2 до 40 символов</span>
+      <div class="err" role="alert">{{err_name}}</div>
+    </div>
+    <button class="btn pr">Сохранить имя</button>
+  </form>
+</section>
+
+<section class="panel settings">
+  <h2>Смена пароля</h2>
+  <form method="post" action="/settings/password" novalidate>
+    <div class="f">
+      <label for="current">Текущий пароль</label>
+      <input id="current" name="current" type="password" autocomplete="current-password" maxlength="72">
+      <div class="err" role="alert">{{err_current}}</div>
+    </div>
+    <div class="f">
+      <label for="password">Новый пароль</label>
+      <input id="password" name="password" type="password" autocomplete="new-password" maxlength="72">
+      <span class="mut">Не менее 6 символов</span>
+      <div class="err" role="alert">{{err_password}}</div>
+    </div>
+    <div class="f">
+      <label for="password2">Повторите новый пароль</label>
+      <input id="password2" name="password2" type="password" autocomplete="new-password" maxlength="72">
+      <div class="err" role="alert">{{err_password2}}</div>
+    </div>
+    <button class="btn pr">Изменить пароль</button>
+  </form>
+</section>

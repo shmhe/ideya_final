@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}}</title>
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="{{bodyClass}}">
+
+<!-- Шапка сайта: логотип, поиск и меню -->
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="/"><img src="/img/logo.png" alt="" width="30" height="34">Есть идея</a>
+
+    <!-- Поиск: обычная форма, результаты показывает страница /ideas -->
+    <form id="hsearch" role="search" method="get" action="/ideas">
+      <label for="q" class="sr-only">Поиск идей</label>
+      <input id="q" name="q" type="search" placeholder="Поиск по идеям" maxlength="100" autocomplete="off" value="{{q}}">
+      <input type="hidden" name="cat" value="{{cat}}">
+    </form>
+
+    <!-- Меню на узких экранах: флажок и подпись к нему открывают меню без скриптов -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Открыть меню">
+    <label class="btn burger" for="menu-toggle">
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Меню</span>
+    </label>
+    <nav id="nav" aria-label="Основное меню">{{{nav}}}</nav>
+  </div>
+</header>
+
+<!-- Основное содержимое и боковая панель -->
+<div class="layout">
+  <main id="app">{{{flash}}}{{{content}}}</main>
+  {{{side}}}
+</div>
+
+<footer class="site-footer">Хакатон 1.0, трек «Есть идея». <a href="/service">Демо-аккаунты и инструкции</a></footer>
+
+</body>
+</html>

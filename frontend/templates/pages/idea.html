@@ -1,0 +1,25 @@
+<!-- Страница одной идеи -->
+<p><a href="/ideas">К ленте</a></p>
+{{{deletedBanner}}}
+<article class="idea-page">
+  <div class="idea-body">
+    <div class="meta">
+      <span class="tag">{{category}}</span>
+      <span>Автор: {{author}}</span>
+      <span>{{created}}</span>
+    </div>
+    <h1>{{title}}</h1>
+    {{{photo}}}
+    <h2>Описание проблемы</h2>
+    <div class="section">{{problem}}</div>
+    <h2>Решение автора</h2>
+    <div class="section">{{solution}}</div>
+    <div class="row">{{{actions}}}</div>
+  </div>
+</article>
+
+<section class="block">
+  <h2>Комментарии ({{commentCount}})</h2>
+  {{{commentForm}}}
+  {{{comments}}}
+</section>
